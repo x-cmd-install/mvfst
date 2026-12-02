@@ -2,15 +2,15 @@ about:
   description: "An implementation of the QUIC transport protocol."
   license: MIT
   homepage: 
-  head: c4007c0
+  head: 1079f45
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T17:01:26Z
+  collectedAt: 2026-12-02T22:14:20Z
 timeline:
   created: 2018-04-09
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
@@ -19,22 +19,22 @@ popularity:
   watcher: 69
   fork: 297
   release: 0
-  contributor: 274
+  contributor: 275
   pullRequest: 291
   issue: 194
 language:
-  C++: 8845362
-  Rust: 6134647
+  C++: 8847564
+  Rust: 6407435
   Python: 517851
   CMake: 276519
-  Starlark: 230718
+  Starlark: 231302
   Shell: 19166
   C: 7092
   Jinja: 4921
-totalBytes: 16036276
+totalBytes: 16311850
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
     openPR: 0
@@ -42,7 +42,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -50,7 +50,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -58,7 +58,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
     mergedPR: 0
     openPR: 0
@@ -66,7 +66,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 0
     openPR: 0
@@ -74,7 +74,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
     mergedPR: 0
     openPR: 0
@@ -87,24 +87,24 @@ total:
   openPR: 14
   closedIssue: 165
   openIssue: 29
-  commit: 10656
+  commit: 10687
 ---
 path: /home/runner/.x-repo/github.com/facebook/mvfst
-collectedAt: 2026-12-01T17:01:49Z
+collectedAt: 2026-12-02T22:14:27Z
 loc:
   Cpp:
-    code: 165504
-    comments: 14173
-    blanks: 21968
+    code: 165545
+    comments: 14174
+    blanks: 21970
     files: 297
   Rust:
-    code: 134741
-    comments: 4966
-    blanks: 10326
-    files: 182
+    code: 140624
+    comments: 5261
+    blanks: 10689
+    files: 183
   CHeader:
-    code: 31081
-    comments: 10157
+    code: 31082
+    comments: 10160
     blanks: 8052
     files: 263
   Python:
@@ -133,7 +133,7 @@ loc:
     blanks: 67
     files: 5
   Toml:
-    code: 323
+    code: 322
     comments: 11
     blanks: 59
     files: 13
@@ -154,7 +154,7 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 564
+    comments: 565
     blanks: 173
     files: 10
   Text:
@@ -163,9 +163,9 @@ loc:
     blanks: 0
     files: 2
 total:
-  code: 353355
-  comments: 46521
-  blanks: 44330
-  files: 927
+  code: 359279
+  comments: 47301
+  blanks: 44698
+  files: 928
 ---
 
