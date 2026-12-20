@@ -14,11 +14,11 @@ x install mvfst
 
 ## Code insight
 
-Total: **415,472** lines of code across **925** files in the top 5 languages.
+Total: **415,471** lines of code across **925** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 183,935 | 7,082 | 13,516 | 209 |
+| Rust | 183,934 | 7,082 | 13,516 | 209 |
 | Cpp | 177,212 | 15,294 | 23,134 | 305 |
 | CHeader | 31,847 | 10,736 | 8,244 | 266 |
 | Python | 11,552 | 1,176 | 1,860 | 43 |
@@ -35,18 +35,18 @@ Total: **415,472** lines of code across **925** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 18 · **Open PRs**: 9 · **Closed issues**: 187 · **Open issues**: 9 · **Commits**: 10908
+- **Releases**: 0 · **Merged PRs**: 18 · **Open PRs**: 9 · **Closed issues**: 187 · **Open issues**: 9 · **Commits**: 10913
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for mvfst lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:15:14Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:57:11Z._
