@@ -14,15 +14,15 @@ x install mvfst
 
 ## Code insight
 
-Total: **417,568** lines of code across **929** files in the top 5 languages.
+Total: **425,878** lines of code across **932** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 185,147 | 7,114 | 13,597 | 210 |
-| Cpp | 177,843 | 15,330 | 23,214 | 307 |
-| CHeader | 32,079 | 10,879 | 8,318 | 267 |
+| Rust | 191,653 | 7,412 | 13,953 | 212 |
+| Cpp | 179,484 | 15,408 | 23,406 | 307 |
+| CHeader | 32,226 | 10,959 | 8,343 | 268 |
 | Python | 11,552 | 1,176 | 1,860 | 43 |
-| CMake | 6,338 | 1,759 | 854 | 102 |
+| CMake | 6,354 | 1,759 | 855 | 102 |
 
 ## Source
 
@@ -35,18 +35,18 @@ Total: **417,568** lines of code across **929** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 18 · **Open PRs**: 8 · **Closed issues**: 188 · **Open issues**: 9 · **Commits**: 10926
+- **Releases**: 0 · **Merged PRs**: 18 · **Open PRs**: 8 · **Closed issues**: 188 · **Open issues**: 9 · **Commits**: 10953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for mvfst lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:12:58Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:12:12Z._
