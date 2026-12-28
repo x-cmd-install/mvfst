@@ -31,22 +31,31 @@ Total: **426,664** lines of code across **932** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,676 · **Forks**: 300 · **Open issues**: 199 · **Contributors**: 281
+- **Stars**: 1,677 · **Forks**: 299 · **Open issues**: 199 · **Contributors**: 281
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 18 · **Open PRs**: 9 · **Closed issues**: 188 · **Open issues**: 11 · **Commits**: 10968
+- **Releases**: 0 · **Merged PRs**: 18 · **Open PRs**: 8 · **Closed issues**: 188 · **Open issues**: 11 · **Commits**: 10968
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+## Distribution status
+
+Reported by **40** distros on [repology.org](https://repology.org/project/mvfst). **2** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2026.12.14.00` | ✅ latest |
+| Nix unstable | `2026.07.27.00` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -57,4 +66,4 @@ Install metadata for mvfst lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:37:58Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:26:36Z._
