@@ -100,9 +100,9 @@
   srcname: net/mvfst
   binname: mvfst
   visiblename: net/mvfst
-  version: 2026.10.26.00
-  origversion: 2026.10.26.00_1
-  status: outdated
+  version: 2026.12.14.00
+  origversion: null
+  status: newest
   summary: Implementation of the QUIC transport protocol
   maintainers:
     - yuri@freebsd.org
@@ -153,7 +153,7 @@
 - repo: homebrew
   srcname: mvfst
   visiblename: mvfst
-  version: 2026.11.30.00
+  version: 2026.12.14.00
   origversion: null
   status: newest
   summary: QUIC transport protocol implementation
@@ -299,6 +299,15 @@
     - lf-@github
   licenses:
     - MIT
+- repo: xrepo
+  srcname: mvfst
+  visiblename: mvfst
+  version: 2024.07.01
+  origversion: null
+  status: legacy
+  summary: An implementation of the QUIC transport protocol.
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: mvfst
   visiblename: mvfst
@@ -339,6 +348,30 @@
     - nixpkgs@emily.moe
     - techknowlogick@gitea.com
     - lf-@github
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: mvfst
+  binname: mvfst
+  visiblename: mvfst
+  version: 2025.11.24.00
+  origversion: 2025.11.24.00-1
+  status: outdated
+  summary: An implementation of the QUIC transport protocol
+  maintainers:
+    - envolution@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: mvfst-git
+  binname: mvfst-git
+  visiblename: mvfst-git
+  version: 2025.06.02.00
+  origversion: 2025.06.02.00+r8625+g1c496afd2-1
+  status: rolling
+  summary: An implementation of the QUIC transport protocol
+  maintainers:
+    - envolution@aur
   licenses:
     - MIT
 - repo: vcpkg
@@ -415,15 +448,6 @@
   srcname: mvfst
   visiblename: mvfst
   version: 2024.06.24
-  origversion: null
-  status: legacy
-  summary: An implementation of the QUIC transport protocol.
-  licenses:
-    - MIT
-- repo: xrepo
-  srcname: mvfst
-  visiblename: mvfst
-  version: 2024.07.01
   origversion: null
   status: legacy
   summary: An implementation of the QUIC transport protocol.
