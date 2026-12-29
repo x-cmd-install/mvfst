@@ -14,15 +14,15 @@ x install mvfst
 
 ## Code insight
 
-Total: **426,664** lines of code across **932** files in the top 5 languages.
+Total: **428,979** lines of code across **932** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 192,068 | 7,434 | 13,978 | 212 |
+| Rust | 194,387 | 7,483 | 14,083 | 212 |
 | Cpp | 179,849 | 15,431 | 23,460 | 307 |
 | CHeader | 32,232 | 10,981 | 8,344 | 268 |
 | Python | 11,552 | 1,176 | 1,860 | 43 |
-| CMake | 6,354 | 1,759 | 855 | 102 |
+| CMake | 6,350 | 1,758 | 855 | 102 |
 
 ## Source
 
@@ -35,27 +35,18 @@ Total: **426,664** lines of code across **932** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 18 · **Open PRs**: 8 · **Closed issues**: 188 · **Open issues**: 11 · **Commits**: 10968
+- **Releases**: 0 · **Merged PRs**: 18 · **Open PRs**: 8 · **Closed issues**: 188 · **Open issues**: 11 · **Commits**: 10974
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-
-## Distribution status
-
-Reported by **40** distros on [repology.org](https://repology.org/project/mvfst). **2** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2026.12.14.00` | ✅ latest |
-| Nix unstable | `2026.07.27.00` | ⚠️ outdated |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -66,4 +57,4 @@ Install metadata for mvfst lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:26:36Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:48:51Z._
